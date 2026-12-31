@@ -1,0 +1,345 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Final Surprise | Cyber Hussaineen</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+    color: white;
+    text-align: center;
+    background: radial-gradient(circle at center, #38145e, #10051f 60%, #020208);
+    overflow-x: hidden;
+}
+
+.container {
+    position: relative;
+    z-index: 2;
+    min-height: 100vh;
+    padding: 45px 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.brand {
+    color: gold;
+    letter-spacing: 5px;
+    font-size: 14px;
+    margin-bottom: 30px;
+    text-shadow: 0 0 15px gold;
+}
+
+h1 {
+    font-size: clamp(38px, 10vw, 75px);
+    color: gold;
+    text-shadow: 0 0 20px gold, 0 0 40px #ff00cc;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px gold; }
+    to { text-shadow: 0 0 35px gold, 0 0 55px #ff00cc; }
+}
+
+.subtitle {
+    color: #e8d5ff;
+    margin: 20px 0;
+    letter-spacing: 2px;
+}
+
+.gift {
+    font-size: 100px;
+    margin: 25px 0;
+    animation: bounce 2s infinite;
+    cursor: pointer;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+}
+
+.surprise-btn {
+    padding: 16px 35px;
+    border: none;
+    border-radius: 35px;
+    background: linear-gradient(90deg, gold, #ff7be5);
+    color: #160522;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 0 25px gold;
+    transition: .3s;
+}
+
+.surprise-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 40px #ff00cc;
+}
+
+.message-box {
+    display: none;
+    max-width: 600px;
+    width: 100%;
+    margin-top: 30px;
+    padding: 30px 22px;
+    border: 1px solid gold;
+    border-radius: 22px;
+    background: #ffffff10;
+    box-shadow: 0 0 30px #ff00cc55;
+    animation: appear 1s ease;
+}
+
+.message-box.show {
+    display: block;
+}
+
+@keyframes appear {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.message-box h2 {
+    color: gold;
+    margin-bottom: 20px;
+}
+
+.message-box p {
+    color: #eee0ff;
+    line-height: 2;
+    margin-bottom: 15px;
+}
+
+.signature {
+    font-size: 23px;
+    font-weight: bold;
+    color: #ffb6f9;
+    text-shadow: 0 0 15px #ff00cc;
+    margin-top: 25px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.btn {
+    padding: 14px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.back {
+    border: 1px solid gold;
+    color: white;
+}
+
+.restart {
+    color: #10051f;
+    background: linear-gradient(90deg, gold, #ff9ce8);
+}
+
+.btn:hover {
+    transform: scale(1.08);
+}
+
+footer {
+    color: #c5a9df;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-top: 45px;
+}
+
+.sparkle {
+    position: fixed;
+    top: -30px;
+    font-size: 20px;
+    pointer-events: none;
+    animation: fall linear forwards;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh) rotate(500deg);
+        opacity: 0;
+    }
+}
+
+#fireworks {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 5;
+}
+</style>
+</head>
+
+<body>
+
+<div id="fireworks"></div>
+
+<main class="container">
+
+    <div class="brand">✦ CYBER HUSSAINEEN ✦</div>
+
+    <h1>The Final Surprise!</h1>
+
+    <p class="subtitle">
+        One last gift, from my heart to you. ❤️
+    </p>
+
+    <div class="gift" id="gift">🎁</div>
+
+    <button class="surprise-btn" onclick="openSurprise()">
+        🎉 OPEN YOUR SURPRISE
+    </button>
+
+    <div class="message-box" id="messageBox">
+
+        <h2>✨ A Special Message For You ✨</h2>
+
+        <p>
+            My dear best friend,
+            this little website is a special gift
+            created to celebrate the beginning
+            of another beautiful year.
+        </p>
+
+        <p>
+            I wish you countless reasons to smile,
+            wonderful opportunities, great success
+            and happiness throughout 2027.
+        </p>
+
+        <p>
+            Always remember that you are appreciated.
+            May Allah guide you, protect you
+            and bless every good step you take.
+        </p>
+
+        <p>
+            Thank you for being an amazing friend.
+            Let's make more beautiful memories!
+        </p>
+
+        <div class="signature">
+            FROM CYBER HUSSAINEEN ❤️
+        </div>
+
+        <h2 style="margin-top:25px">
+            HAPPY NEW YEAR 2027! 🎆
+        </h2>
+
+    </div>
+
+    <div class="buttons">
+
+        <a href="page4.html" class="btn back">
+            ← BACK
+        </a>
+
+        <a href="index.html" class="btn restart">
+            🏠 START AGAIN
+        </a>
+
+    </div>
+
+    <footer>
+        DESIGNED WITH ❤️ BY CYBER HUSSAINEEN
+        <br><br>
+        © 2027 ALL RIGHTS RESERVED
+    </footer>
+
+</main>
+
+<script>
+
+function openSurprise() {
+
+    const box = document.getElementById("messageBox");
+    const gift = document.getElementById("gift");
+
+    box.classList.add("show");
+
+    gift.textContent = "🎉";
+
+    document.querySelector(".surprise-btn").textContent =
+        "❤️ SURPRISE OPENED!";
+
+    launchFireworks();
+
+}
+
+// Falling stars
+const symbols = ["✨", "⭐", "💖", "🌟"];
+
+function createSparkle() {
+
+    const sparkle = document.createElement("div");
+
+    sparkle.className = "sparkle";
+
+    sparkle.textContent =
+        symbols[Math.floor(Math.random() * symbols.length)];
+
+    sparkle.style.left = Math.random() * 100 + "vw";
+
+    sparkle.style.animationDuration =
+        (4 + Math.random() * 5) + "s";
+
+    document.body.appendChild(sparkle);
+
+    setTimeout(() => sparkle.remove(), 10000);
+
+}
+
+setInterval(createSparkle, 500);
+
+// Fireworks
+function launchFireworks() {
+
+    const area = document.getElementById("fireworks");
+
+    for (let i = 0; i < 35; i++) {
+
+        const particle = document.createElement("div");
+
+        particle.textContent = ["✨", "🎆", "⭐", "💖"][
+            Math.floor(Math.random() * 4)
+        ];
+
+        particle.style.position = "absolute";
+        particle.style.left = Math.random() * 100 + "vw";
+        particle.style.top = Math.random() * 80 + "vh";
+        particle.style.fontSize = "25px";
+        particle.style.animation = "appear 1s ease";
+
+        area.appendChild(particle);
+
+        setTimeout(() => particle.remove(), 2000);
+    }
+}
+
+</script>
+
+</body>
+</html>

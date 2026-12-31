@@ -1,0 +1,370 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Welcome 2027 |Hussaineen Uthman</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+    color: white;
+    background: radial-gradient(circle at top, #25105c, #080817 60%, #020208);
+    overflow-x: hidden;
+    text-align: center;
+}
+
+/* Background stars */
+.stars {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    background-image:
+    radial-gradient(white 1px, transparent 1px),
+    radial-gradient(#b68cff 1px, transparent 1px);
+    background-size: 65px 65px, 100px 100px;
+    background-position: 0 0, 30px 40px;
+    animation: stars 15s linear infinite;
+    opacity: .45;
+}
+
+@keyframes stars {
+    from { transform: translateY(0); }
+    to { transform: translateY(-100px); }
+}
+
+/* Main container */
+.container {
+    position: relative;
+    z-index: 2;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 35px 18px;
+}
+
+.brand {
+    color: #ffd700;
+    font-size: 17px;
+    letter-spacing: 5px;
+    margin-bottom: 30px;
+    text-shadow: 0 0 15px gold;
+    animation: fade 2s ease;
+}
+
+h1 {
+    font-size: clamp(48px, 12vw, 95px);
+    font-weight: 900;
+    background: linear-gradient(
+        90deg, #fff, #ffd700, #ff8cfa, #fff
+    );
+    background-size: 300%;
+    -webkit-background-clip: text;
+    color: transparent;
+    animation: shine 5s linear infinite;
+    text-shadow: 0 0 30px #a855f7;
+}
+
+@keyframes shine {
+    to { background-position: 300%; }
+}
+
+.subtitle {
+    color: #d9c8ff;
+    font-size: 19px;
+    margin: 15px 0;
+    letter-spacing: 2px;
+}
+
+.friend {
+    color: #ffd700;
+    font-size: 24px;
+    margin: 22px 0;
+    text-shadow: 0 0 15px gold;
+}
+
+.message {
+    max-width: 550px;
+    line-height: 1.8;
+    color: #ddd7f7;
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+/* Countdown */
+.countdown {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: 25px 0;
+}
+
+.time-box {
+    width: 75px;
+    padding: 14px 5px;
+    border: 1px solid #b68cff;
+    border-radius: 12px;
+    background: #ffffff0d;
+    box-shadow: 0 0 15px #8b5cf6;
+}
+
+.time-box strong {
+    display: block;
+    color: #ffd700;
+    font-size: 25px;
+}
+
+.time-box small {
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+/* Music button */
+.music-btn {
+    margin: 15px;
+    padding: 13px 25px;
+    border: 1px solid gold;
+    border-radius: 30px;
+    background: transparent;
+    color: gold;
+    font-size: 15px;
+    cursor: pointer;
+    box-shadow: 0 0 15px #ffd70055;
+    transition: .3s;
+}
+
+.music-btn:hover {
+    background: gold;
+    color: #080817;
+    transform: scale(1.07);
+}
+
+.music-icon {
+    display: inline-block;
+}
+
+.playing .music-icon {
+    animation: rotate 2s linear infinite;
+}
+
+@keyframes rotate {
+    to { transform: rotate(360deg); }
+}
+
+/* Next button */
+.next-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 15px 35px;
+    border-radius: 30px;
+    text-decoration: none;
+    color: #080817;
+    font-weight: bold;
+    background: linear-gradient(90deg, gold, #ff9cf5);
+    box-shadow: 0 0 25px #d8aaff;
+    transition: .3s;
+}
+
+.next-btn:hover {
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 0 35px gold;
+}
+
+footer {
+    margin-top: 40px;
+    color: #a89abf;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+/* Fireworks */
+.firework {
+    position: fixed;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: gold;
+    box-shadow:
+        0 0 10px gold,
+        20px 20px #ff55dd,
+        -20px -20px #55ddff,
+        30px -25px #ffd700,
+        -30px 25px #b68cff;
+    animation: boom 3s infinite;
+    pointer-events: none;
+}
+
+.firework.one {
+    top: 20%;
+    left: 15%;
+}
+
+.firework.two {
+    top: 35%;
+    right: 15%;
+    animation-delay: 1s;
+}
+
+.firework.three {
+    bottom: 20%;
+    left: 50%;
+    animation-delay: 2s;
+}
+
+@keyframes boom {
+    0% { transform: scale(0); opacity: 0; }
+    50% { transform: scale(3); opacity: 1; }
+    100% { transform: scale(0); opacity: 0; }
+}
+
+@keyframes fade {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+</style>
+</head>
+
+<body>
+
+<div class="stars"></div>
+
+<div class="firework one"></div>
+<div class="firework two"></div>
+<div class="firework three"></div>
+
+<main class="container">
+
+    <div class="brand">✦ CYBER HUSSAINEEN ✦</div>
+
+    <p class="subtitle">A NEW BEGINNING • A NEW JOURNEY</p>
+
+    <h1>2027</h1>
+
+    <h2 class="friend">✨ To My Best Friend ✨</h2>
+
+    <p class="message">
+        A new year is another beautiful opportunity
+        to create wonderful memories.
+        May this year bring happiness, success,
+        peace and endless blessings into your life.
+        Thank you for being a special friend!
+    </p>
+
+    <h3>🎆 Countdown to 2027 🎆</h3>
+
+    <div class="countdown">
+        <div class="time-box">
+            <strong id="days">00</strong>
+            <small>DAYS</small>
+        </div>
+
+        <div class="time-box">
+            <strong id="hours">00</strong>
+            <small>HOURS</small>
+        </div>
+
+        <div class="time-box">
+            <strong id="minutes">00</strong>
+            <small>MINUTES</small>
+        </div>
+
+        <div class="time-box">
+            <strong id="seconds">00</strong>
+            <small>SECONDS</small>
+        </div>
+    </div>
+
+    <!-- Background Music -->
+    <audio id="bgMusic" loop>
+    <source src="Hh.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+const music = document.getElementById("bgMusic");
+
+// Play music
+music.volume = 0.5;
+
+document.addEventListener("click", () => {
+    music.play();
+}, { once: true });
+</script>
+
+
+    <a href="page2.html" class="next-btn">
+        OPEN MY HEART ➜
+    </a>
+
+    <footer>
+        MADE WITH ❤️ BY CYBER HUSSAINEEN
+        <br><br>
+        © 2027 ALL RIGHTS RESERVED
+    </footer>
+
+</main>
+
+<script>
+// Countdown
+function updateCountdown() {
+    const target = new Date("January 1, 2027 00:00:00").getTime();
+    const now = new Date().getTime();
+    const distance = target - now;
+
+    if (distance <= 0) {
+        document.querySelector(".countdown").innerHTML =
+            "<h2 style='color:gold'>🎉 HAPPY NEW YEAR 2027! 🎉</h2>";
+        return;
+    }
+
+    document.getElementById("days").textContent =
+        Math.floor(distance / (1000 * 60 * 60 * 24));
+
+    document.getElementById("hours").textContent =
+        Math.floor((distance / (1000 * 60 * 60)) % 24);
+
+    document.getElementById("minutes").textContent =
+        Math.floor((distance / (1000 * 60)) % 60);
+
+    document.getElementById("seconds").textContent =
+        Math.floor((distance / 1000) % 60);
+}
+
+updateCountdown();
+setInterval(updateCountdown, 1000);
+
+
+// Music Play / Pause
+const music = document.getElementById("music");
+const musicBtn = document.getElementById("musicBtn");
+const musicText = document.getElementById("musicText");
+
+async function toggleMusic() {
+    if (music.paused) {
+        try {
+            await music.play();
+            musicText.textContent = "Pause Music";
+            musicBtn.classList.add("playing");
+        } catch (error) {
+            musicText.textContent = "Music unavailable - check music.mp3";
+        }
+    } else {
+        music.pause();
+        musicText.textContent = "Play New Year Music";
+        musicBtn.classList.remove("playing");
+    }
+}
+</script>
+
+</body>
+</html>
